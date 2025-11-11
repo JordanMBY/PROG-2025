@@ -1,0 +1,114 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Documento sin título</title>
+</head>
+<link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+<body>
+        <h1 class="text-center mb-4"> FORMULARIO DE INGRESO DE PACIENTE</h1>
+        <h2 class="text-center mb-4">CLÍNICA SAN PABLO</h2>
+        <form>
+            <div class="mb-3">
+                <label class="col-form-label" >Fecha de ingreso:</label>
+                <input type="date" class="form-control" name="fecha_ingreso">
+
+                <label class="col-form-label" >Hora de ingreso:</label>
+                <input type="time" class="form-control" name="hora_ingreso">
+            </div>
+            <div class="mb-3">
+                <h2 class="text-center mb-4">1. DATOS PERSONALES DEL PACIENTE</h2>
+                <label  class="col-form-label">Nombre completo:</label>
+                <input type="text" class="form-control" name="nombre_completo">
+
+                <label  class="col-form-label">Documento de identidad (DNI/Pasaporte):</label>
+                <input type="text" class="form-control" name="documento_identidad">
+
+                <label  class="col-form-label">Fecha de nacimiento:</label>
+                <input type="date" class="form-control" name="fecha_nacimiento">
+
+                <label  class="col-form-label">Edad:</label>
+                <input type="text" class="form-control" name="edad">
+
+                <label  class="col-form-label">Sexo:</label>
+                <div class="mb-3">
+                    <input type="radio"  name="sexo" value="masculino"> Masculino
+                    <input type="radio"  name="sexo" value="femenino"> Femenino
+                    <input type="radio"  name="sexo" value="otro"> Otro
+                </div>
+
+                <label  class="col-form-label">Estado civil:</label>
+                <div class="mb-3">
+                    <input type="radio" name="estado_civil" value="soltero/a"> Soltero/a
+                    <input type="radio" name="estado_civil" value="casado/a"> Casado/a
+                    <input type="radio" name="estado_civil" value="divorciado/a"> Divorciado/a
+                    <input type="radio" name="estado_civil" value="viudo/a"> Viudo/a
+                    <input type="radio" name="estado_civil" value="union_libre"> Unión libre
+                </div>
+
+                <label>Dirección:</label>
+                <input type="text" class="form-control" name="direccion">
+
+                <label>Teléfono de contacto:</label>
+                <input type="text" class="form-control" name="telefono">
+
+                <label>Correo electrónico:</label>
+                <input type="text" class="form-control" name="email">
+
+                <label>Persona de contacto (familiar o responsable):</label>
+                <input type="text" name="contacto_nombre" placeholder="Nombre">
+                <input type="text" name="contacto_parentesco" placeholder="Parentesco">
+                <input type="text" name="contacto_telefono" placeholder="Teléfono">
+            </div>
+
+            <div class="mb-3">
+                <h2 class="text-center mb-4">2. INFORMACIÓN MÉDICA</h2>
+                <label class="form-label">Motivo de ingreso:</label><br>
+                <textarea name="motivo_ingreso" rows="4"></textarea><br>
+
+                <label class="form-label">Síntomas principales:</label><br>
+                <textarea name="sintomas" rows="4"></textarea><br>
+
+                <label class="form-label">Fecha de inicio de los síntomas:</label>
+                <input type="date" name="fecha_sintomas"><br>
+
+                <label class="form-label">Alergias conocidas:</label>
+                <div class="radio-group">
+                    <input type="radio" name="alergias" value="no"> No
+                    <input type="radio" name="alergias" value="si"> Sí
+                </div>
+                <input type="text" class="form-control" name="alergias_detalle" placeholder="Especificar alergias"><br>
+
+                <label>Antecedentes médicos personales:</label>
+                <div class="mb-3">
+                    <input type="checkbox" name="antecedentes" value="ninguno"> Ninguno
+                    <input type="checkbox" name="antecedentes" value="hipertension"> Hipertensión
+                    <input type="checkbox" name="antecedentes" value="diabetes"> Diabetes
+                    <input type="checkbox" name="antecedentes" value="asma"> Asma
+                    <input type="checkbox" name="antecedentes" value="cardiopatias"> Cardiopatías
+                    <input type="checkbox" name="antecedentes" value="otros"> Otros
+                </div>
+                <input type="text" class="form-control" name="antecedentes_otros" placeholder="Especificar otros"><br>
+
+
+                <label>Cirugías previas:</label>
+                <div class="radio-group">
+                    <input type="radio" name="cirugias" value="no"> No
+                    <input type="radio" name="cirugias" value="si"> Sí
+                </div>
+                <input type="text" class="form-control" name="cirugias_detalle" placeholder="Especificar cirugías"><br>
+
+                <label>Medicamentos actuales:</label>
+                <div class="radio-group">
+                    <input type="radio" name="medicamentos" value="no"> No
+                    <input type="radio" name="medicamentos" value="si"> Sí
+                </div>
+                <textarea name="medicamentos_detalle" rows="4" placeholder="Nombre, dosis y frecuencia"></textarea><br>
+
+                <label>Antecedentes familiares relevantes:</label><br>
+                <textarea name="antecedentes_familiares" rows="4"></textarea>
+            </div>
+		<button type="button" class="btn btn-primary btn-lg">Registrar</button>
+	</form>
+</body>
+</html>

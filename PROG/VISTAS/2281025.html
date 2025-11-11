@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ingresar Vectores</title>
+  <link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+</head>
+<body>
+<div class="container my-5">
+  <div class="p-4 border rounded shadow-sm">
+    <h4 id="tituloInstruccion"></h4>
+    
+    <div id="formularioVector" class="mb-4">
+      <label class="form-label">Ingrese los <span id="numElementosSpan"></span> elementos del vector:</label>
+      <div class="input-group">
+        <input type="text" class="form-control" id="inputVector" placeholder="1, 2, 3, 4">
+        <button type="button" class="btn btn-primary" onclick="guardarVectores()">Guardar Vector</button>
+      </div>
+      <small class="text-muted">Separa los números con comas. Ej: 1, 2, 3</small>
+    </div>
+
+    <div class="mt-4">
+      <h5>Vectores Guardados:</h5>
+      <div id="listaVectores" class="border rounded p-3" style="min-height: 100px; background-color: #;">
+		<div class="row gx-1 align-items-center">
+			<div class="col-lg-10 col-md-10 col-sm-10 px-1 d-flex align-items-center">
+				<label id="vector1-1"> . </label>
+				<label id="vector1-2"> . </label>
+				<label id="vector1-3"> . </label>
+				<label id="vector1-4"> . </label>
+				<label id="vector1-5"> . </label>
+				<label id="vector1-6"> . </label>
+				<label id="vector1-7"> . </label>
+				<label id="vector1-8"> . </label>
+				<label id="vector1-9"> . </label>
+				<label id="vector1-10"> . </label>
+			</div>
+		 </div>
+		<div class="row gx-1 align-items-center">
+			<div class="col-lg-10 col-md-10 col-sm-10 px-1 d-flex align-items-center">
+				<label id="vector2-1"> . </label>
+				<label id="vector2-2"> . </label>
+				<label id="vector2-3"> . </label>
+				<label id="vector2-4"> . </label>
+				<label id="vector2-5"> . </label>
+				<label id="vector2-6"> . </label>
+				<label id="vector2-7"> . </label>
+				<label id="vector2-8"> . </label>
+				<label id="vector2-9"> . </label>
+				<label id="vector2-10"> . </label>
+			</div>
+		 </div>
+		<div class="row gx-1 align-items-center">
+			<div class="col-lg-10 col-md-10 col-sm-10 px-1 d-flex align-items-center">
+				<label id="vector3-1"> . </label>
+				<label id="vector3-2"> . </label>
+				<label id="vector3-3"> . </label>
+				<label id="vector3-4"> . </label>
+				<label id="vector3-5"> . </label>
+				<label id="vector3-6"> . </label>
+				<label id="vector3-7"> . </label>
+				<label id="vector3-8"> . </label>
+				<label id="vector3-9"> . </label>
+				<label id="vector3-10"> . </label>
+			</div>
+		 </div>
+		<div class="row gx-1 align-items-center">
+			<div class="col-lg-10 col-md-10 col-sm-10 px-1 d-flex align-items-center">
+				<label id="vector4-1"> . </label>
+				<label id="vector4-2"> . </label>
+				<label id="vector4-3"> . </label>
+				<label id="vector4-4"> . </label>
+				<label id="vector4-5"> . </label>
+				<label id="vector4-6"> . </label>
+				<label id="vector4-7"> . </label>
+				<label id="vector4-8"> . </label>
+				<label id="vector4-9"> . </label>
+				<label id="vector4-10"> . </label>
+			</div>
+		 </div>
+		<div class="row gx-1 align-items-center">
+			<div class="col-lg-10 col-md-10 col-sm-10 px-1 d-flex align-items-center">
+				<label id="vector5-1"> . </label>
+				<label id="vector5-2"> . </label>
+				<label id="vector5-3"> . </label>
+				<label id="vector5-4"> . </label>
+				<label id="vector5-5"> . </label>
+				<label id="vector5-6"> . </label>
+				<label id="vector5-7"> . </label>
+				<label id="vector5-8"> . </label>
+				<label id="vector5-9"> . </label>
+				<label id="vector5-10"> . </label>
+			</div>
+		 </div>
+      </div>
+    </div>
+
+    <div class="mt-4">
+      <button type="button" class="btn btn-success me-2" onclick="Sumar()">Sumar Vectores</button>
+      <div id="listaVectoresSumados" class="border rounded p-3 mt-3" style="min-height: 80px; background-color: #e8f5e9;">
+			<div class="col-lg-10 col-md-10 col-sm-10 px-1 d-flex align-items-center">
+				<label id="resultado-1"> . </label>
+				<label id="resultado-2"> . </label>
+				<label id="resultado-3"> . </label>
+				<label id="resultado-4"> . </label>
+				<label id="resultado-5"> . </label>
+				<label id="resultado-6"> . </label>
+				<label id="resultado-7"> . </label>
+				<label id="resultado-8"> . </label>
+				<label id="resultado-9"> . </label>
+				<label id="resultado-10"> . </label>
+			</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="JS/28102025.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Compras</title>
+	<link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+<style>
+        .btn {
+            width: 100%;
+            height: 50px;
+            font-size: 18px;
+        }
+	</style>
+</head>
+<script language="javascript" src="JS/23102025.js"></script>
+
+<body>
+	<div class="container my-5">
+        <h1 class="text-center mb-4">Compras</h1>
+	<form class="p-4 border rounded shadow-sm">
+		<div class="row gx-1"> 
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<label class="col-form-label" id="Peras">Peras</label>
+			</div>
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<label class="col-form-label" id="consto1">$2</label>    
+			</div>
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<input type="checkbox" class="form-check-input" id="Pedido1">    
+			</div>	
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">			
+            	<input type="text" id="cantidad1" class="form-control" value="" >
+			</div>			
+		</div>
+		<div class="row gx-1"> 
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<label class="col-form-label" id="Manzanas">Manzanas</label>
+			</div>
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<label class="col-form-label" id="costo3">$1,5</label>    
+			</div>
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<input type="checkbox" class="form-check-input" id="Pedido2">    
+			</div>	
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">			
+            	<input type="text" id="cantidad2" class="form-control" value="" >
+			</div>
+			<div class="form-group col-lg-2 col-md-2 col-sm-2 px-2"  style="height: 20px;">
+				<button type="button" class="btn btn-primary btn-sm" id="CostoTotal" onClick="total()">Comprar</button>
+			</div>
+		</div>
+		<div class="row gx-1"> 
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<label class="col-form-label" id="Arroz">Arroz</label>
+			</div>
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<label class="col-form-label" id="consto3">$1</label>    
+			</div>
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<input type="checkbox" class="form-check-input" id="Pedido3">    
+			</div>	
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">			
+            	<input type="text" id="cantidad3" class="form-control" value="" >
+			</div>
+		</div>
+		<div class="row gx-1"> 
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<label class="col-form-label" id="Aceite">Aceite</label>
+			</div>
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<label class="col-form-label" id="consto4">$2,75</label>    
+			</div>
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<input type="checkbox" class="form-check-input" id="Pedido4">    
+			</div>	
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">			
+            	<input type="text" id="cantidad4" class="form-control" value="" >
+			</div>
+		</div>
+		<div class="row gx-1"> 
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<label class="col-form-label" id="Harina">Harina</label>
+			</div>
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<label class="col-form-label" id="consto5">$2</label>    
+			</div>
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">
+				<input type="checkbox" class="form-check-input" id="Pedido5">    
+			</div>	
+			<div class="form-group col-lg-1 col-md-1 col-sm-1 px-1">			
+            	<input type="text" id="cantidad5" class="form-control" value="" >
+			</div>
+		</div>
+	</form>	
+	<div class="totals">
+            <div>
+				<div>
+					<lavel class="col-form-label" id="total">.</lavel>
+				</div>
+                <div>Iva 15%</div>
+                <div class="xxx">
+					<label  class="col-form-label" id="totalIVA">.</label>
+				</div>
+            </div>
+	</div>
+</div>
+</body>
+</html>

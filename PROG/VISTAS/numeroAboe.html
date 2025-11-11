@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>C.D.B.O.H</title>
+<link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+
+</head>
+<script language="javascript" src="JS/numeroAboe.js"></script>
+<body>
+	
+	<div class="container my-5">
+        <h1 class="text-center mb-4">Cambiar decimal a binario, octal y hexadecimal</h1>
+		<input type="text" id="Decimal" class="form-control" value="" >
+
+	<form class="p-4 border rounded shadow-sm">
+		<div class="row gx-1 align-items-center">
+			<div class="col-lg-4 col-md-4 col-sm-4 px-1 d-flex align-items-center">
+				<input type="radio" class="form-check-input me-2" id="binario" name="number_system">
+				<label class="form-check-label" for="binario">Binario</label>
+		    </div>
+			<div class="col-lg-4 col-md-4 col-sm-4 px-1 d-flex align-items-center">
+				<input type="radio" class="form-check-input me-2" id="octal" name="number_system">
+				<label class="form-check-label" for="octal">Octal</label>
+			</div>
+			<div class="col-lg-4 col-md-4 col-sm-4 px-1 d-flex align-items-center">
+				<input type="radio" class="form-check-input me-2" id="hexadecimal" name="number_system">
+				<label class="form-check-label" for="hexadecimal">Hexadecimal</label>
+		    </div>
+		</div><br>
+		<div class="row gx-1"> 
+			<div class="form-group col-lg-8 col-md-8 col-sm8 px-8 d-flex justify-content-center">
+				<button type="button" class="btn btn-primary btn-sm" id="CostoTotal" onclick="	cambiar()">Cambiar</button>
+			</div>
+		</div><br>
+		
+		<div class="row gx-1"> 
+			<div class="form-group col-lg-8 col-md-8 col-sm-8 px-1">
+				<label class="col-form-label" id="resultado1">.</label>
+			</div>
+		</div><br>
+		
+		<div class="row gx-1"> 
+			<div class="form-group col-lg-8 col-md-8 col-sm-8 px-1">
+				<label class="col-form-label" id="resultado2">.</label>
+			</div>
+
+		</div>
+	</form>	
+</div>
+
+</body>
+</html>

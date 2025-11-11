@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Registrar la asistencia</title>
+	<link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+</head>
+
+<body>
+	
+<div class="container my-5">
+        <h1 class="text-center mb-4">Registro de Asistencia a Cita Médica</h1>
+        <form class="p-4 border rounded shadow-sm">
+            <div class="mb-3">
+                <label for="identificacion" class="form-label">Documento de Identidad</label>
+                <input type="text" class="form-control" id="identificacion" placeholder="Cedula" required>
+            </div>
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre Completo</label>
+                <input type="text" class="form-control" id="nombre" placeholder="Nombre Completo" required>
+            </div>
+            <div class="mb-3">
+                <label for="seguro" class="form-label">Número de Afiliación/Seguro</label>
+                <input type="text" class="form-control" id="seguro" placeholder="Afiliación/Seguro">
+            </div>
+
+            <div class="mb-3">
+                <label for="fechaCita" class="form-label">Fecha de la Cita</label>
+                <input type="date" class="form-control" id="Fecha de Cita" required>
+            </div>
+            <div class="mb-3">
+                <label for="horaCita" class="form-label">Hora de la Cita</label>
+                <input type="time" class="form-control" id="Hora de Cita" required>
+            </div>
+            <div class="mb-3">
+                <label for="medico" class="form-label">Nombre del Médico o Especialidad</label>
+                <input type="text" class="form-control" id="medico" placeholder="Nombre de medico" required>
+            </div>
+            <div class="mb-3">
+                <label for="codigoCita" class="form-label">Código de la Cita (Opcional)</label>
+                <input type="text" class="form-control" id="codigoCita" placeholder="Código">
+            </div>
+
+            <div class="d-grid gap-2">
+                <button type="submit" class="btn btn-primary">Registrar Asistencia</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

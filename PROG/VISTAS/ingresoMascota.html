@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Documento sin título</title>
+</head>
+<link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+<body>
+<table width="0" border="">
+  <tbody>
+    <tr>
+      <td>	<h2>Registrar mascota</h2></td>
+
+      <td><img src="../PUBLIC/IMG/perros.jpeg" width="250" height="250" alt=""/></td>
+    </tr>
+  </tbody>
+</table>
+
+    <form>
+        <div class="Información Personal">
+
+            <p><label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre"></p>
+			
+           <p><label for="Especie">Especie:</label>
+            <select id="Espece" name="Especi">
+                <option value="Perro">Perro</option>
+				<option value="Gato">Gato</option><br>
+				 </select></p>
+
+            <p><label for="fecha">Fecha de Nacimiento:</label>
+            <input type="date" id="fecha" name="fecha"></p>
+            <label>Sexo de mascota:
+			</label><br>
+			
+            <input type="radio" id="Macha" name="genero" value="Macha">
+            <label for="Macha">Macho</label><br>
+			
+            <input type="radio" id="Hembra" name="genero" value="Hembra">
+            <label for="Hembra">Hembra</label><br>
+        </div>
+			
+        <div class="Información de Contacto de Responsable">
+            <h3>Información de Contacto</h3>
+			 <p><label for="Nombres">Nombre Completo:</label>
+            <input type="Nombres" id="Nombres" name="Nombres"></p>
+			
+            <p><label for="correo">Correo Electrónico:</label>
+            <input type="email" id="correo" name="correo"></p>
+			
+            <p><label for="telefono">Número de Teléfono:</label>
+            <input type="tele" id="telefono" name="telefono"></p>
+
+        </div>
+
+        <button>Registrar Mascota</button>
+    </form>
+
+	
+</body>
+</html>

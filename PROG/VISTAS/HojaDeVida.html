@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida - Jordan Machado</title>
+    <link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body class="py-5">
+<div class="container">
+    <header class="text-center mb-5">
+        <img id="fotoPerfil" src="../PUBLIC/IMG/carnet Jordan Machado.jpg" alt="Foto de perfil" class="rounded-circle profile-img mb-3">
+        <h1 id="nombreCompleto" class="display-5 fw-bold text-dark">Jordan Isaac Machado Martínez</h1>
+        <p class="lead text-muted">Estudiante de Desarrollo de Software</p>
+    </header>
+
+    <div class="row g-4">
+        <div class="col-lg-4">
+            <div class="card shadow-sm mb-4">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-user text-primary me-2"></i>Datos Personales</h5>
+                    <ul id="datosPersonales" class="list-group list-group-flush">
+                        <li class="list-group-item"><i class="fas fa-envelope text-primary me-2"></i> <span>jordanissac10@gmail.com</span></li>
+                        <li class="list-group-item"><i class="fas fa-phone text-primary me-2"></i> <span>0988996025</span></li>
+                        <li class="list-group-item"><i class="fas fa-map-marker-alt text-primary me-2"></i> <span>Ibarra, Ecuador, EC</span></li>
+                        <li class="list-group-item"><i class="fas fa-home text-primary me-2"></i> <span>Barrio 19 De Enero Leopoldo Benitez V. 1-40</span></li>
+                    </ul>
+                </div>
+            </div>
+
+			<div class="card shadow-sm mb-4">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-cogs text-primary me-2"></i>Competencias</h5>
+                    <ul id="competencias" class="list-unstyled"></ul>
+                </div>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-language text-primary me-2"></i>Idiomas</h5>
+                    <ul id="idiomas" class="list-unstyled"></ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-8">
+            <div class="card shadow-sm mb-4">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-briefcase text-primary me-2"></i>Experiencia Técnica</h5>
+                    <div class="mb-3">
+                        <h6 class="fw-bold text-primary">Aplicaciones que uso</h6>
+                        <ul id="aplicaciones" class="list-unstyled ms-3"></ul>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-primary">Lenguajes de programación</h6>
+                        <ul id="lenguajes" class="list-unstyled ms-3"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card shadow-sm mb-4">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-graduation-cap text-primary me-2"></i>Formación Académica</h5>
+                    <div id="formacion"></div>
+                </div>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-users text-primary me-2"></i>Referencias Personales</h5>
+                    <div id="referencias" class="row g-3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const datos = JSON.parse(localStorage.getItem('hojaDeVida'));
+
+    if (datos) {
+        if (datos.foto) {
+            document.getElementById('fotoPerfil').src = datos.foto;
+        }
+
+        document.getElementById('nombreCompleto').textContent = datos.nombre || 'Jordan Isaac Machado Martínez';
+
+        const dp = document.querySelectorAll('#datosPersonales span');
+        dp[0].textContent = datos.email || 'jordanissac10@gmail.com';
+        dp[1].textContent = datos.telefono || '0988996025';
+        dp[2].textContent = datos.nacimiento || 'Ibarra, Ecuador, EC';
+        dp[3].textContent = datos.direccion || 'Barrio 19 De Enero Leopoldo Benitez V. 1-40';
+
+        const compUL = document.getElementById('competencias');
+        compUL.innerHTML = '';
+        (datos.competencias || []).forEach(c => {
+            const li = document.createElement('li');
+            li.className = 'mb-2';
+            li.innerHTML = `<strong>${c}</strong>`;
+            compUL.appendChild(li);
+        });
+
+        const idiUL = document.getElementById('idiomas');
+        idiUL.innerHTML = '';
+        (datos.idiomas || []).forEach(i => {
+            const li = document.createElement('li');
+            li.className = 'mb-2';
+            li.innerHTML = `<strong>${i}</strong>`;
+            idiUL.appendChild(li);
+        });
+
+        const appsUL = document.getElementById('aplicaciones');
+        appsUL.innerHTML = '';
+        (datos.apps || []).forEach(a => {
+            const li = document.createElement('li');
+            li.textContent = a;
+            appsUL.appendChild(li);
+        });
+
+        const lengUL = document.getElementById('lenguajes');
+        lengUL.innerHTML = '';
+        (datos.lenguajes || []).forEach(l => {
+            const li = document.createElement('li');
+            li.textContent = l;
+            lengUL.appendChild(li);
+        });
+
+        const formDiv = document.getElementById('formacion');
+        formDiv.innerHTML = '';
+        (datos.formacion || []).forEach(f => {
+            const div = document.createElement('div');
+            div.className = 'mb-3';
+            div.innerHTML = `
+                <h6 class="fw-bold">${f.titulo} <small class="text-muted">(${f.año || 'Actual'})</small></h6>
+                <p class="text-primary mb-0">${f.institucion}</p>
+            `;
+            formDiv.appendChild(div);
+        });
+
+        const refRow = document.getElementById('referencias');
+        refRow.innerHTML = '';
+        (datos.referencias || []).forEach((r, i) => {
+            const col = document.createElement('div');
+            col.className = 'col-md-6';
+            col.innerHTML = `
+                <div class="reference-card">
+                    <h6 class="fw-bold text-primary">REFERENCIA ${i + 1}</h6>
+                    <p class="mb-1 fw-semibold">${r.nombre}</p>
+                    <p class="mb-1"><small>Parentesco: <strong>${r.parentesco}</strong></small></p>
+                    <p class="mb-0"><small><i class="fas fa-phone text-success"></i> ${r.numero}</small></p>
+                </div>
+            `;
+            refRow.appendChild(col);
+        });
+    }
+</script>
+</body>
+</html>

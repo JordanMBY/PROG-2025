@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida - Jordan Machado</title>
+<link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+
+</head>
+<body class="py-4">
+<div class="container">
+<header class="profile-header text-center">
+        <div class="profile-img-container mb-3">
+            <img id="profileImage" src="" alt="Foto de perfil" class="rounded-circle profile-img" id="EntradaImagen">
+            <div class="upload-overlay">
+                <div>
+                    <i class="fas fa-camera fa-lg mb-1"></i><br>
+                    <small>Cambiar foto</small>
+                </div>
+            </div>
+            <input type="file" id="imageUpload" accept="image/*" style="display: none;">
+        </div>
+
+        <h1 class="display-5 fw-bold text-dark">
+            <input type="text" class="form-control form-control-lg text-center border-0 bg-transparent fw-bold" placeholder="Nombre Completo" style="font-size: inherit;" id="EntradaNombre">
+        </h1>
+        <p class="lead text-muted">Estudiante de carrera de desarrollo de software</p>
+    </header>
+
+    <div class="row g-4">
+        <div class="col-lg-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-user me-2"></i>Datos personales</h5>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <i class="fas fa-envelope text-primary me-2"></i>
+                            <input type="email" class="form-control border-0 ps-4" placeholder="correo@ejemplo.com">
+                        </li>
+                        <li class="list-group-item">
+                            <i class="fas fa-phone text-primary me-2"></i>
+                            <input type="tel" class="form-control border-0 ps-4" placeholder="+593 999 999 999" id="Entradatelefono">
+                        </li>
+                        <li class="list-group-item">
+                            <i class="fas fa-map-marker-alt text-primary me-2"></i>
+                            <input type="text" class="form-control border-0 ps-4" placeholder="Lugar de nacimiento Ibarra, Ecuador, EC" id="EntradanNacimiento">
+                        </li>
+                        <li class="list-group-item">
+                            <i class="fas fa-home text-primary me-2"></i>
+                            <input type="text" class="form-control border-0 ps-4" placeholder="Dirección" id="EntradaDireccion">
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-cogs me-2"></i>Competencias</h5>
+                    <div class="mb-3">
+                        <input type="text" class="form-control mb-2" placeholder="Competencia 1" id="EntradaCompetencia1">
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control mb-2" placeholder="Competencia 2 "
+						id="EntradaCompetencia2">
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control mb-2" placeholder="Competencia 3"
+						id="EntradaCompetencia3">
+                    </div>
+					<div class="mb-3">
+                        <input type="text" class="form-control mb-2" placeholder="Competencia 4"
+						id="EntradaCompetencia4">
+                    </div>
+                </div>
+            </div>
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-language me-2"></i>Idiomas</h5>
+                    <div class="mb-3">
+                        <input type="text" class="form-control mb-2" placeholder="Español"
+						id="Entradaidioma1">
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control mb-2" placeholder="Inglés"
+						id="Entradaidioma2">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-8">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-briefcase me-2"></i>Experiencia</h5>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h6 class="fw-bold text-primary">
+                                <input type="text" class="form-control form-control-sm d-inline-block w-auto border-0 bg-transparent"  placeholder="Tipo de experiencia">
+                            </h6>
+                            <ul class="list-unstyled ms-3">
+                                <li><input type="text" class="form-control border-0 bg-transparent" placeholder="Responsabilidad 1" id="EntradaResponsabilidad11"></li>
+                                <li><input type="text" class="form-control border-0 bg-transparent" placeholder="Responsabilidad 2" id="EntradaResponsabilidad12"></li>
+                                <li><input type="text" class="form-control border-0 bg-transparent" placeholder="Responsabilidad 3" id="EntradaResponsabilidad13"></li>
+                                <li><input type="text" class="form-control border-0 bg-transparent" placeholder="Responsabilidad 4" id="EntradaResponsabilidad14"></li>
+                            </ul>
+                        </div>
+                        <div class="timeline-item">
+                            <h6 class="fw-bold text-primary">
+                                <input type="text" class="form-control form-control-sm d-inline-block w-auto border-0 bg-transparent" placeholder="Puesto / Proyecto">
+                            </h6>
+                            <ul class="list-unstyled ms-3">
+                                <li><input type="text" class="form-control border-0 bg-transparent" placeholder="Responsabilidad 1" id="EntradaResponsabilidad21"></li>
+                                <li><input type="text" class="form-control border-0 bg-transparent" placeholder="Responsabilidad 2" id="EntradaResponsabilidad22"></li>
+                                <li><input type="text" class="form-control border-0 bg-transparent" placeholder="Responsabilidad 3" id="EntradaResponsabilidad23"></li>
+                                <li><input type="text" class="form-control border-0 bg-transparent" placeholder="Responsabilidad 4" id="EntradaResponsabilidad24"></li>
+                                <li><input type="text" class="form-control border-0 bg-transparent" placeholder="Responsabilidad 5" id="EntradaResponsabilidad25"></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-graduation-cap me-2"></i>Formación</h5>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <h6 class="fw-bold">
+                                <input type="text" class="form-control border-0 bg-transparent" placeholder="Técnico en Desarrollo de Software" id="EntradaFormación11">
+                            </h6>
+                            <p class="text-primary mb-0">
+                                <input type="text" class="form-control border-0 bg-transparent text-primary" placeholder="Instituto Superior Tecnológico" id="EntradaFormación12">
+                            </p>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <h6 class="fw-bold">
+                                <input type="text" class="form-control border-0 bg-transparent" placeholder="Bachiller en Informática" id="EntradaFormación21">
+                            </h6>
+                            <p class="text-primary mb-0">
+                                <input type="text" class="form-control border-0 bg-transparent text-primary" placeholder="Unidad Educativa XYZ" id="EntradaFormación22">
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="section-title"><i class="fas fa-users me-2"></i>Referencias personales</h5>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="reference-card">
+                                <h6 class="fw-bold text-primary">REFERENCIA 1</h6>
+                                <p class="mb-1"><input type="text" class="form-control border-0 bg-transparent p-0" placeholder="Nombre completo" id="EntradaREFERENCIANombre1"></p>
+                                <p class="mb-1"><small>Parentesco: <input type="text" class="form-control border-0 bg-transparent d-inline-block w-auto p-0" placeholder="Ej. Padre" id="EntradaREFERENCIAParentesco1"></small></p>
+                                <p class="mb-0"><small><i class="fas fa-phone"></i> <input type="tel" class="form-control border-0 bg-transparent d-inline-block w-auto p-0" placeholder="0999999999" id="EntradaREFERENCIANumero1"></small></p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="reference-card">
+                                <h6 class="fw-bold text-primary">REFERENCIA 2</h6>
+                                <p class="mb-1"><input type="text" class="form-control border-0 bg-transparent p-0" placeholder="Nombre completo" id="EntradaREFERENCIANombre2"></p>
+                                <p class="mb-1"><small>Parentesco: <input type="text" class="form-control border-0 bg-transparent d-inline-block w-auto p-0" placeholder="Ej. Profesor" id="EntradaREFERENCIAParentesco2"></small></p>
+                                <p class="mb-0"><small><i class="fas fa-phone"></i> <input type="tel" class="form-control border-0 bg-transparent d-inline-block w-auto p-0" placeholder="0999999999" id="EntradaREFERENCIANumero2"></small></p>
+                            </div>
+                        </div>
+						<div class="col-md-6">
+                            <div class="reference-card">
+                                <h6 class="fw-bold text-primary">REFERENCIA 3</h6>
+                                <p class="mb-1"><input type="text" class="form-control border-0 bg-transparent p-0" placeholder="Nombre completo" id="EntradaREFERENCIANombre3"></p>
+                                <p class="mb-1"><small>Parentesco: <input type="text" class="form-control border-0 bg-transparent d-inline-block w-auto p-0" placeholder="Ej. Profesor" id="EntradaREFERENCIAParentesco3"></small></p>
+                                <p class="mb-0"><small><i class="fas fa-phone"></i> <input type="tel" class="form-control border-0 bg-transparent d-inline-block w-auto p-0" placeholder="0999999999" id="EntradaREFERENCIANumero3"></small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><br>
+		<div class="d-grid">
+			<button type="button" id="registrar" class="btn btn-primary btn-lg" onClick="registrar()">Registrar</button>
+		</div>
+</div>
+<script>
+    const profileImg = document.getElementById('profileImage');
+    const imageUpload = document.getElementById('imageUpload');
+    const imgContainer = document.querySelector('.profile-img-container');
+
+    imgContainer.addEventListener('click', () => {
+        imageUpload.click();
+    });
+
+    imageUpload.addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                profileImg.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+    });
+
+  function registrar() {
+    const datos = {
+        foto: profileImg.src && profileImg.src.startsWith('data:') ? profileImg.src : '',
+
+        nombre: document.getElementById('EntradaNombre').value.trim() || 'Jordan Isaac Machado Martinez',
+
+        email: document.querySelector('input[type="email"]').value.trim() || 'jordanissac10@gmail.com',
+        telefono: document.getElementById('Entradatelefono').value.trim() || '0988996025',
+        nacimiento: document.getElementById('EntradanNacimiento').value.trim() || 'Ibarra, Ecuador, EC',
+        direccion: document.getElementById('EntradaDireccion').value.trim() || 'Barrio 19 De Enero Leopoldo Benitez V. 1-40',
+
+        competencias: [
+            document.getElementById('EntradaCompetencia1').value.trim() || 'Trabajo en equipo',
+            document.getElementById('EntradaCompetencia2').value.trim() || 'Programación en Java',
+            document.getElementById('EntradaCompetencia3').value.trim() || 'Programación en PHP',
+            document.getElementById('EntradaCompetencia4').value.trim() || 'Programación en HTML'
+        ].filter(c => c),
+
+        idiomas: [
+            document.getElementById('Entradaidioma1').value.trim() || 'Español',
+            document.getElementById('Entradaidioma2').value.trim() || 'Inglés'
+        ].filter(i => i),
+
+        apps: [
+            document.getElementById('EntradaResponsabilidad11').value.trim() || 'Visual Studio Code',
+            document.getElementById('EntradaResponsabilidad12').value.trim() || 'Apache NetBeans',
+            document.getElementById('EntradaResponsabilidad13').value.trim() || 'Adobe Dreamweaver',
+            document.getElementById('EntradaResponsabilidad14').value.trim() || 'MySQL Workbench'
+        ].filter(a => a),
+
+        lenguajes: [
+            document.getElementById('EntradaResponsabilidad21').value.trim() || 'Java',
+            document.getElementById('EntradaResponsabilidad22').value.trim() || 'PHP',
+            document.getElementById('EntradaResponsabilidad23').value.trim() || 'HTML',
+            document.getElementById('EntradaResponsabilidad24').value.trim() || 'JavaScript',
+            document.getElementById('EntradaResponsabilidad25').value.trim() || 'CSS (Bootstrap v5.2)'
+        ].filter(l => l),
+
+        formacion: [
+            {
+                titulo: document.getElementById('EntradaFormación11').value.trim() || 'Técnico en Desarrollo de Software',
+                institucion: document.getElementById('EntradaFormación12').value.trim() || 'Instituto Superior Tecnológico 17 de Julio',
+                año: '2025'
+            },
+            {
+                titulo: document.getElementById('EntradaFormación21').value.trim() || 'Bachiller en Informática',
+                institucion: document.getElementById('EntradaFormación22').value.trim() || 'Unidad Educativa Fiscomisional Nuestra Señora de Fátima',
+                año: '2024'
+            }
+        ],
+
+        referencias: [
+            {
+                nombre: document.getElementById('EntradaREFERENCIANombre1').value.trim() || 'Brenda Machado',
+                parentesco: document.getElementById('EntradaREFERENCIAParentesco1').value.trim() || 'Hermana',
+                numero: document.getElementById('EntradaREFERENCIANumero1').value.trim() || '0992053838'
+            },
+            {
+                nombre: document.getElementById('EntradaREFERENCIANombre2').value.trim() || 'Sonia Martínez',
+                parentesco: document.getElementById('EntradaREFERENCIAParentesco2').value.trim() || 'Madre',
+                numero: document.getElementById('EntradaREFERENCIANumero2').value.trim() || '0988996025'
+            },
+            {
+                nombre: document.getElementById('EntradaREFERENCIANombre3').value.trim() || 'Dayana Machado',
+                parentesco: document.getElementById('EntradaREFERENCIAParentesco3').value.trim() || 'Hermana',
+                numero: document.getElementById('EntradaREFERENCIANumero3').value.trim() || '0999259329'
+            }
+        ].filter(r => r.nombre)
+    };
+
+    localStorage.setItem('hojaDeVida', JSON.stringify(datos));
+
+	  window.open('HojaDeVida.html', '_blank');
+}
+</script>
+</body>
+</html>

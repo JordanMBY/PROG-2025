@@ -1,0 +1,131 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Ejemplo de Acordeón con Bootstrap</title>
+</head>
+<link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+<body>
+<div class="container">
+	<div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                    Datos Personales #1
+                </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+					<div class="mb-3">
+                		<label  class="col-form-label">Nombre completo:</label>
+                			<input type="text" class="form-control" name="nombre_completo">
+                		<label  class="col-form-label">Documento de identidad (DNI/Pasaporte):</label>
+                			<input type="text" class="form-control" name="documento_identidad">
+                		<label  class="col-form-label">Fecha de nacimiento:</label>
+                			<input type="date" class="form-control" name="fecha_nacimiento">
+                		<label  class="col-form-label">Edad:</label>
+                			<input type="text" class="form-control" name="edad">
+                		<label  class="col-form-label">Sexo:</label>
+                			<div class="mb-3">
+                    			<input type="radio"  name="sexo" value="masculino"> Masculino
+                    			<input type="radio"  name="sexo" value="femenino"> Femenino
+                    			<input type="radio"  name="sexo" value="otro"> Otro
+                			</div>
+                		<label  class="col-form-label">Estado civil:</label>
+                			<div class="mb-3">
+                    			<input type="radio" name="estado_civil" value="soltero/a"> Soltero/a
+                    			<input type="radio" name="estado_civil" value="casado/a"> Casado/a
+                	    		<input type="radio" name="estado_civil" value="divorciado/a"> Divorciado/a
+                    			<input type="radio" name="estado_civil" value="viudo/a"> Viudo/a
+                    			<input type="radio" name="estado_civil" value="union_libre"> Unión libre
+                			</div>
+                		<label>Dirección:</label>
+                			<input type="text" class="form-control" name="direccion">
+                		<label>Teléfono de contacto:</label>
+                			<input type="text" class="form-control" name="telefono">
+                		<label>Correo electrónico:</label>
+                			<input type="text" class="form-control" name="email">
+				    	<div class="d-flex justify-content-center mt-5">
+        					<button class="btn btn-primary mx-auto">Guardar</button>
+   						</div>
+					</div>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                    Datos Academicos #2
+                </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+					    <label  class="col-form-label">Nivel educativo alcanzado:</label>
+                			<input type="text" class="form-control" name="NUVELACA">
+                		<label  class="col-form-label">Institución educativa:</label>
+                			<input type="text" class="form-control" name="Institución">
+                		<label  class="col-form-label">Título o grado obtenido:</label>
+                			<input type="text" class="form-control" name="TITULO">
+                		<label  class="col-form-label">Área de especialización o carrera:</label>
+                			<input type="text" class="form-control" name="edad">
+					    <label  class="col-form-label">Título o grado obtenido:</label>
+                			<input type="text" class="form-control" name="TITULO">
+                		<label  class="col-form-label">Área de especialización o carrera:</label>
+                			<input type="text" class="form-control" name="edad">
+						<label  class="col-form-label">Certificaciones o cursos adicionales:</label>
+                			<input type="text" class="form-control" name="cursos">
+                		<label  class="col-form-label">Promedio o calificaciones:</label>
+                			<input type="text" class="form-control" name="calificaciones">
+						<div class="d-flex justify-content-center mt-5">
+        					<button class="btn btn-primary mx-auto">Guardar</button>
+   						</div>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    Capacitacion #3
+                </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+					<div class="mb-3">
+                		<label  class="col-form-label">Nombre del curso o capacitación:</label>
+                			<input type="text" class="form-control" name="nombre_curso">
+                		<label  class="col-form-label">Institución o entidad que lo impartió:</label>
+                			<input type="text" class="form-control" name="institucion">
+                		<label  class="col-form-label">Fecha de inicio</label>
+                			<input type="date" class="form-control" name="fecha_inicio">
+                		<label  class="col-form-label">Fecha de fin</label>
+                			<input type="date" class="form-control" name="fecha_fin">
+                		<label  class="col-form-label">Modalidad:</label>
+                		<div class="mb-3">
+                    			<input type="radio"  name="noda" value="presencial"> Presencial
+                    			<input type="radio"  name="noda" value="virtual"> Virtual
+                    			<input type="radio"  name="noda" value="híbrida"> Híbrida
+						</div>
+                		<label  class="col-form-label">Duración(horas):</label>
+                			<input type="text" class="form-control" name="Duración">
+                		<label  class="col-form-label">Certificación:</label>
+                			<input type="text" class="form-control" name="Certificación">
+                		<label  class="col-form-label">Nivel o categoría:</label>
+                		<div class="mb-3">
+                    			<input type="radio"  name="Nivel" value="básico"> Básico
+                    			<input type="radio"  name="Nivel" value="intermedio"> Intermedio
+                    			<input type="radio"  name="Nivel" value="avanzado"> Avanzado
+                    			<input type="radio"  name="Nivel" value="especializado"> Especializado
+
+				    		<div class="d-flex justify-content-center mt-5">
+        						<button class="btn btn-primary mx-auto">Guardar</button>
+   							</div>
+						</div>
+               		 </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="../PUBLIC/JS/bootstrap.bundle.min.js"></script>
+</body>
+</html>

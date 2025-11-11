@@ -1,0 +1,114 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<title>Calculadora</title>
+<style>
+        .calculator {
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+        }
+        .display {
+            width: 100%;
+            height: 50px;
+            font-size: 24px;
+            text-align: right;
+            margin-bottom: 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .btn {
+            width: 100%;
+            height: 50px;
+            font-size: 18px;
+        }
+</style>
+<link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+</head>
+
+<script language="javascript" src="JS/calculadora.js"></script>
+
+<body>
+	<input type="text" id="aux" name="aux" class="form-control" value="0">
+	<input type="text" id="opaux" name="opaux" class="form-control" value="">
+<div class="container">
+		<h5 class="text-center">Calculadora</h5>
+        <div class="row justify-content-center">
+            <input type="text" id="resultado" name="resultado" class="form-control" placeholder="0">
+			
+        </div>
+	
+    <div class="row">
+	<div class="forn-group col-lg-3 col-nd-3 col-xs-3"></div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3"></div>
+	<div class="forn-group col-lg-3 col-nd-3 col-xs-3"></div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3 d-flex justify-content-end">
+		<button  type="button" data-mdb-button-init class="operator btn btn-info" value="/" onClick="operar('d')">/</button>
+	</div>
+	</div>
+	
+<div class="row ">
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init value="7" data-mdb-ripple-init class="btn btn-light waves-effect" onClick="pantalla(7)">7</button>
+	</div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init value="8" data-mdb-ripple-init class="btn btn-light waves-effect" onClick="pantalla(8)">8</button>
+	</div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init value="9" data-mdb-ripple-init class="btn btn-light waves-effect" onClick="pantalla(9)">9</button>
+	</div>
+	<div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init class="operator btn btn-info" value="*" onClick="operar('m')">*</button>
+	</div>
+</div>
+	
+<div class="row">
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init value="4" data-mdb-ripple-init class="btn btn-light waves-effect" onClick="pantalla(4)">4</button>
+	</div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init value="5" data-mdb-ripple-init class="btn btn-light waves-effect" onClick="pantalla(5)">5</button>
+	</div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init value="6" data-mdb-ripple-init class="btn btn-light waves-effect" onClick="pantalla(6)">6</button>
+	</div>
+	<div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init class="operator btn btn-info" value="-" onClick="operar('r')">-</button>
+	</div>
+</div>
+	
+<div class="row">
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init value="1" data-mdb-ripple-init class="btn btn-light waves-effect" onClick="pantalla(1)">1</button>
+	</div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init value="2" data-mdb-ripple-init class="btn btn-light waves-effect" onClick="pantalla(2)">2</button>
+	</div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init value="3" data-mdb-ripple-init class="btn btn-light waves-effect" onClick="pantalla(3)">3</button>
+	</div>
+	<div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init class="operator btn btn-info" value="+" onClick="operar('s')">+</button>
+	</div>
+</div>
+	
+<div class="row">
+	<div class="forn-group col-lg-3 col-nd-3 col-xs-3"><button  type="button" data-mdb-button-init class="equal-sign operator btn btn-default" value="=" onclick="borrar()">borrar</button>
+	</div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init value="0" data-mdb-ripple-init class="btn btn-light waves-effect" onClick="pantalla(0)">0</button>
+	</div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init class="decimal function btn btn-secondary" value=".">.</button>
+	</div>
+    <div class="forn-group col-lg-3 col-nd-3 col-xs-3">
+		<button  type="button" data-mdb-button-init class="equal-sign operator btn btn-default" value="=" onClick="resultado()">=</button>
+	</div>
+</div>
+</div>
+</body>
+</html>
